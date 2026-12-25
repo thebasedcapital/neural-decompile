@@ -1,0 +1,3 @@
+obj_dir/
+*.bin
+ternary_real_model_data.rs

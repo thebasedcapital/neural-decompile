@@ -1,0 +1,936 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64 -mtune=generic -O2 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=/build/yosys/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+
+-- Running command `read_verilog bci_ternary_core.v; hierarchy -check -top bci_ternary_core; proc; opt; fsm; opt; memory; opt; stat' --
+
+1. Executing Verilog-2005 frontend: bci_ternary_core.v
+Parsing Verilog input from `bci_ternary_core.v' to AST representation.
+Generating RTLIL representation for module `\bci_ternary_core'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \bci_ternary_core
+
+2.2. Analyzing design hierarchy..
+Top module:  \bci_ternary_core
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:323$431 in module bci_ternary_core.
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:322$422 in module bci_ternary_core.
+Marked 7 switch rules as full_case in process $proc$bci_ternary_core.v:316$382 in module bci_ternary_core.
+Marked 3 switch rules as full_case in process $proc$bci_ternary_core.v:315$357 in module bci_ternary_core.
+Marked 3 switch rules as full_case in process $proc$bci_ternary_core.v:314$332 in module bci_ternary_core.
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:302$322 in module bci_ternary_core.
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:296$313 in module bci_ternary_core.
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:290$303 in module bci_ternary_core.
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:272$295 in module bci_ternary_core.
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:271$287 in module bci_ternary_core.
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:270$279 in module bci_ternary_core.
+Marked 1 switch rules as full_case in process $proc$bci_ternary_core.v:269$271 in module bci_ternary_core.
+Marked 27 switch rules as full_case in process $proc$bci_ternary_core.v:329$105 in module bci_ternary_core.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 6 redundant assignments.
+Promoted 60 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~55 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:323$431'.
+     1/1: $1\sym_shr$func$bci_ternary_core.v:323$27.$result[31:0]$435
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:322$422'.
+     1/1: $1\sym_shr$func$bci_ternary_core.v:322$26.$result[31:0]$426
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:316$382'.
+     1/7: $2\tanh_q15$func$bci_ternary_core.v:316$24.$result[16:0]$421
+     2/7: $1\tanh_q15$func$bci_ternary_core.v:316$24.$result[16:0]$419
+     3/7: $3\sigmoid_q15$func$bci_ternary_core.v:143$25.pos[15:0]$411
+     4/7: $2\sigmoid_q15$func$bci_ternary_core.v:143$25.pos[15:0]$407
+     5/7: $1\sigmoid_q15$func$bci_ternary_core.v:143$25.pos[15:0]$403
+     6/7: $2\tanh_q15$func$bci_ternary_core.v:316$24.xc[31:0]$398
+     7/7: $1\tanh_q15$func$bci_ternary_core.v:316$24.xc[31:0]$396
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:315$357'.
+     1/3: $3\sigmoid_q15$func$bci_ternary_core.v:315$23.pos[15:0]$376
+     2/3: $2\sigmoid_q15$func$bci_ternary_core.v:315$23.pos[15:0]$372
+     3/3: $1\sigmoid_q15$func$bci_ternary_core.v:315$23.pos[15:0]$368
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:314$332'.
+     1/3: $3\sigmoid_q15$func$bci_ternary_core.v:314$22.pos[15:0]$351
+     2/3: $2\sigmoid_q15$func$bci_ternary_core.v:314$22.pos[15:0]$347
+     3/3: $1\sigmoid_q15$func$bci_ternary_core.v:314$22.pos[15:0]$343
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:302$322'.
+     1/1: $1\sym_shr$func$bci_ternary_core.v:302$21.$result[31:0]$327
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:296$313'.
+     1/1: $1\sym_shr$func$bci_ternary_core.v:296$20.$result[31:0]$317
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:290$303'.
+     1/1: $1\sym_shr$func$bci_ternary_core.v:290$19.$result[31:0]$308
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:272$295'.
+     1/1: $1\trit_term$func$bci_ternary_core.v:272$18.$result[31:0]$301
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:271$287'.
+     1/1: $1\trit_term$func$bci_ternary_core.v:271$17.$result[31:0]$293
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:270$279'.
+     1/1: $1\trit_term$func$bci_ternary_core.v:270$16.$result[31:0]$285
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:269$271'.
+     1/1: $1\trit_term$func$bci_ternary_core.v:269$15.$result[31:0]$277
+Creating decoders for process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+     1/80: $4\clamp_q12$func$bci_ternary_core.v:481$14.$result[15:0]$159
+     2/80: $3\clamp_q12$func$bci_ternary_core.v:481$14.$result[15:0]$157
+     3/80: $11$lookahead\div_q$104[14:0]$144
+     4/80: $7$bitselwrite$pos$bci_ternary_core.v:465$13[3:0]$143
+     5/80: $10$lookahead\div_q$104[14:0]$141
+     6/80: $6$bitselwrite$pos$bci_ternary_core.v:465$13[3:0]$140
+     7/80: $7$lookahead\div_q$104[14:0]$133 [14:13]
+     8/80: $7$lookahead\div_q$104[14:0]$133 [11:0]
+     9/80: $8$lookahead\div_q$104[12:12]$135
+    10/80: $7$lookahead\div_q$104[14:0]$133 [12]
+    11/80: $9$lookahead\div_q$104[12:12]$137
+    12/80: $5$bitselwrite$pos$bci_ternary_core.v:465$13[3:0]$132
+    13/80: $4$lookahead\div_q$104[14:0]$125 [14]
+    14/80: $4$lookahead\div_q$104[14:0]$125 [12:0]
+    15/80: $5$lookahead\div_q$104[13:13]$127
+    16/80: $4$lookahead\div_q$104[14:0]$125 [13]
+    17/80: $6$lookahead\div_q$104[13:13]$129
+    18/80: $4$bitselwrite$pos$bci_ternary_core.v:465$13[3:0]$124
+    19/80: $3$lookahead\div_q$104[14:0]$121
+    20/80: $3$bitselwrite$pos$bci_ternary_core.v:465$13[3:0]$120
+    21/80: $2$lookahead\div_q$104[14:0]$118
+    22/80: $2\clamp_q12$func$bci_ternary_core.v:481$14.v[31:0]$117
+    23/80: $2\clamp_q12$func$bci_ternary_core.v:481$14.$result[15:0]$116
+    24/80: $2$bitselwrite$pos$bci_ternary_core.v:465$13[3:0]$115
+    25/80: $1$lookahead\div_q$104[14:0]$114
+    26/80: $1\clamp_q12$func$bci_ternary_core.v:481$14.v[31:0]$113
+    27/80: $1\clamp_q12$func$bci_ternary_core.v:481$14.$result[15:0]$112
+    28/80: $1$bitselwrite$pos$bci_ternary_core.v:465$13[3:0]$111
+    29/80: $0\rom_en[0:0]
+    30/80: $0\out_valid[0:0]
+    31/80: $0\h_we[0:0]
+    32/80: $0\x_we[0:0]
+    33/80: $0\ch_we[0:0]
+    34/80: $0\done[0:0]
+    35/80: $0\term1_reg[31:0]
+    36/80: $0\n_reg[16:0]
+    37/80: $0\r_reg[15:0]
+    38/80: $0\z_reg[15:0]
+    39/80: $0\ph_reg[31:0]
+    40/80: $0\px_reg[31:0]
+    41/80: $0\mv_acc[31:0]
+    42/80: $0\mul_acc[47:0]
+    43/80: $0\mul_s[31:0]
+    44/80: $0\mul_u_top[0:0]
+    45/80: $0\mul_u[15:0]
+    46/80: $0\mul_job[3:0]
+    47/80: $0\mul_cnt[3:0]
+    48/80: $0\norm_imad_r[31:0]
+    49/80: $0\norm_mf_r[31:0]
+    50/80: $0\norm_drop_r[0:0]
+    51/80: $0\norm_alive_r[0:0]
+    52/80: $0\div_den[23:0]
+    53/80: $0\div_rem[23:0]
+    54/80: $0\div_sat[0:0]
+    55/80: $0\div_sign[0:0]
+    56/80: $0\div_cnt[3:0]
+    57/80: $0\h_swap_pend[0:0]
+    58/80: $0\rom_buf[31:0]
+    59/80: $0\rom_wait[0:0]
+    60/80: $0\byte_ptr[14:0]
+    61/80: $0\gru_ph[2:0]
+    62/80: $0\blk_cnt[5:0]
+    63/80: $0\row_cnt[6:0]
+    64/80: $0\ch_cnt[7:0]
+    65/80: $0\state[3:0]
+    66/80: $0\out_data[31:0]
+    67/80: $0\out_idx[2:0]
+    68/80: $0\h_wdata[15:0]
+    69/80: $0\h_waddr[6:0]
+    70/80: $0\h_bank_sel[0:0]
+    71/80: $0\x_wdata[15:0]
+    72/80: $0\x_waddr[7:0]
+    73/80: $0\ch_zero_run_wr[15:0]
+    74/80: $0\ch_mad_fast_wr[31:0]
+    75/80: $0\ch_mad_wr[31:0]
+    76/80: $0\ch_mu_wr[31:0]
+    77/80: $0\ch_addr[7:0]
+    78/80: $0\bias_addr[8:0]
+    79/80: $0\rom_addr[12:0]
+    80/80: $0\busy[0:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\bci_ternary_core.\sym_shr$func$bci_ternary_core.v:323$12.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:323$431'.
+No latch inferred for signal `\bci_ternary_core.\sym_shr$func$bci_ternary_core.v:322$11.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:322$422'.
+No latch inferred for signal `\bci_ternary_core.\tanh_q15$func$bci_ternary_core.v:316$10.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:316$382'.
+No latch inferred for signal `\bci_ternary_core.\sigmoid_q15$func$bci_ternary_core.v:315$9.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:315$357'.
+No latch inferred for signal `\bci_ternary_core.\sigmoid_q15$func$bci_ternary_core.v:314$8.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:314$332'.
+No latch inferred for signal `\bci_ternary_core.\sym_shr$func$bci_ternary_core.v:302$7.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:302$322'.
+No latch inferred for signal `\bci_ternary_core.\sym_shr$func$bci_ternary_core.v:296$6.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:296$313'.
+No latch inferred for signal `\bci_ternary_core.\sym_shr$func$bci_ternary_core.v:290$5.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:290$303'.
+No latch inferred for signal `\bci_ternary_core.\trit_term$func$bci_ternary_core.v:272$4.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:272$295'.
+No latch inferred for signal `\bci_ternary_core.\trit_term$func$bci_ternary_core.v:271$3.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:271$287'.
+No latch inferred for signal `\bci_ternary_core.\trit_term$func$bci_ternary_core.v:270$2.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:270$279'.
+No latch inferred for signal `\bci_ternary_core.\trit_term$func$bci_ternary_core.v:269$1.$result' from process `\bci_ternary_core.$proc$bci_ternary_core.v:269$271'.
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\bci_ternary_core.\busy' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2169' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\done' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2174' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\rom_en' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2179' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\rom_addr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2184' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\bias_addr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2189' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\ch_addr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2194' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\ch_we' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2199' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\ch_mu_wr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2204' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\ch_mad_wr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2209' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\ch_mad_fast_wr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2214' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\ch_zero_run_wr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2219' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\x_we' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2224' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\x_waddr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2229' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\x_wdata' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2234' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\h_bank_sel' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2239' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\h_we' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2244' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\h_waddr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2249' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\h_wdata' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2254' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\out_valid' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2259' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\out_idx' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2264' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\out_data' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2269' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\state' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2274' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\ch_cnt' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2279' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\row_cnt' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2284' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\blk_cnt' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2289' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\gru_ph' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2294' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\byte_ptr' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2299' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\rom_wait' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2304' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\rom_buf' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2309' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\h_swap_pend' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2314' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\div_cnt' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2319' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\div_sign' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2324' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\div_sat' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2329' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\div_q' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2334' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\div_rem' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2339' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\div_den' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2344' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\norm_alive_r' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2349' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\norm_drop_r' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2354' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\norm_mf_r' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2359' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\norm_imad_r' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2364' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\mul_cnt' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2369' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\mul_job' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2374' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\mul_u' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2379' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\mul_u_top' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2384' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\mul_s' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2389' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\mul_acc' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2394' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\mv_acc' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2399' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\px_reg' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2404' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\ph_reg' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2409' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\z_reg' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2414' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\r_reg' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2419' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\n_reg' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2424' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\term1_reg' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2429' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.$bitselwrite$pos$bci_ternary_core.v:465$13' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2434' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\clamp_q12$func$bci_ternary_core.v:481$14.$result' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2439' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.\clamp_q12$func$bci_ternary_core.v:481$14.v' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2444' with positive edge clock and positive level reset.
+Creating register for signal `\bci_ternary_core.$lookahead\div_q$104' using process `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+  created $adff cell `$procdff$2449' with positive edge clock and positive level reset.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:323$431'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:323$431'.
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:322$422'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:322$422'.
+Found and cleaned up 7 empty switches in `\bci_ternary_core.$proc$bci_ternary_core.v:316$382'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:316$382'.
+Found and cleaned up 3 empty switches in `\bci_ternary_core.$proc$bci_ternary_core.v:315$357'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:315$357'.
+Found and cleaned up 3 empty switches in `\bci_ternary_core.$proc$bci_ternary_core.v:314$332'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:314$332'.
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:302$322'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:302$322'.
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:296$313'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:296$313'.
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:290$303'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:290$303'.
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:272$295'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:272$295'.
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:271$287'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:271$287'.
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:270$279'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:270$279'.
+Found and cleaned up 1 empty switch in `\bci_ternary_core.$proc$bci_ternary_core.v:269$271'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:269$271'.
+Found and cleaned up 33 empty switches in `\bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+Removing empty process `bci_ternary_core.$proc$bci_ternary_core.v:329$105'.
+Cleaned up 55 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+<suppressed ~218 debug messages>
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+<suppressed ~2 debug messages>
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 973 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 641 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 634 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 630 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 629 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+<suppressed ~1032 debug messages>
+Removed a total of 344 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bci_ternary_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port A of cell $procmux$525: $shr$bci_ternary_core.v:103$312_Y -> { $shr$bci_ternary_core.v:103$312_Y [31:26] 1'0 $shr$bci_ternary_core.v:103$312_Y [24:0] }
+      Replacing known input bits on port A of cell $procmux$522: $shr$bci_ternary_core.v:103$321_Y -> { $shr$bci_ternary_core.v:103$321_Y [31:21] 1'0 $shr$bci_ternary_core.v:103$321_Y [19:0] }
+      Replacing known input bits on port A of cell $procmux$519: $shr$bci_ternary_core.v:103$331_Y -> { $shr$bci_ternary_core.v:103$331_Y [31:21] 1'0 $shr$bci_ternary_core.v:103$331_Y [19:0] }
+      Replacing known input bits on port A of cell $ternary$bci_ternary_core.v:121$401: $sshl$bci_ternary_core.v:143$399_Y -> { 1'0 $sshl$bci_ternary_core.v:143$399_Y [30:0] }
+      Replacing known input bits on port A of cell $ternary$bci_ternary_core.v:121$366: $add$bci_ternary_core.v:315$364_Y -> { 1'0 $add$bci_ternary_core.v:315$364_Y [30:0] }
+      Replacing known input bits on port A of cell $ternary$bci_ternary_core.v:121$341: $add$bci_ternary_core.v:314$339_Y -> { 1'0 $add$bci_ternary_core.v:314$339_Y [30:0] }
+      Replacing known input bits on port B of cell $procmux$1654: \rom_wait -> 1'0
+      Replacing known input bits on port A of cell $procmux$1651: \rom_wait -> 1'0
+      Replacing known input bits on port B of cell $procmux$1684: \rom_wait -> 1'0
+      Replacing known input bits on port A of cell $procmux$1681: \rom_wait -> 1'0
+      Replacing known input bits on port A of cell $procmux$1614: \h_swap_pend -> 1'0
+      Replacing known input bits on port A of cell $ternary$bci_ternary_core.v:307$85: \dq8_c -> { 9'000000000 \dq8_c [22:0] }
+      Replacing known input bits on port A of cell $procmux$444: $shr$bci_ternary_core.v:103$430_Y -> { $shr$bci_ternary_core.v:103$430_Y [31:29] 1'0 $shr$bci_ternary_core.v:103$430_Y [27:0] }
+      Replacing known input bits on port A of cell $procmux$441: $shr$bci_ternary_core.v:103$439_Y -> { $shr$bci_ternary_core.v:103$439_Y [31:30] 1'0 $shr$bci_ternary_core.v:103$439_Y [28:0] }
+      Replacing known input bits on port A of cell $ternary$bci_ternary_core.v:299$75: \dcur_c -> { 1'0 \dcur_c [30:0] }
+      Replacing known input bits on port A of cell $ternary$bci_ternary_core.v:289$60: \d0_c -> { 1'0 \d0_c [30:0] }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$1003.
+    dead port 2/2 on $mux $procmux$1003.
+    dead port 1/2 on $mux $procmux$991.
+    dead port 2/2 on $mux $procmux$991.
+    dead port 1/2 on $mux $procmux$980.
+    dead port 2/2 on $mux $procmux$980.
+    dead port 1/2 on $mux $procmux$956.
+    dead port 2/2 on $mux $procmux$956.
+    dead port 1/2 on $mux $procmux$954.
+    dead port 2/2 on $mux $procmux$954.
+    dead port 2/2 on $mux $procmux$941.
+    dead port 1/2 on $mux $procmux$926.
+    dead port 2/2 on $mux $procmux$926.
+    dead port 1/2 on $mux $procmux$924.
+    dead port 2/2 on $mux $procmux$924.
+    dead port 1/2 on $mux $procmux$921.
+    dead port 2/2 on $mux $procmux$921.
+    dead port 2/2 on $mux $procmux$908.
+    dead port 1/2 on $mux $procmux$906.
+    dead port 2/2 on $mux $procmux$903.
+    dead port 1/2 on $mux $procmux$901.
+    dead port 2/2 on $mux $procmux$884.
+    dead port 1/2 on $mux $procmux$882.
+    dead port 2/2 on $mux $procmux$866.
+    dead port 1/2 on $mux $procmux$864.
+    dead port 2/2 on $mux $procmux$861.
+    dead port 2/2 on $mux $procmux$845.
+    dead port 1/2 on $mux $procmux$843.
+    dead port 2/2 on $mux $procmux$827.
+    dead port 1/2 on $mux $procmux$825.
+    dead port 1/2 on $mux $procmux$809.
+    dead port 2/2 on $mux $procmux$809.
+    dead port 1/2 on $mux $procmux$807.
+    dead port 2/2 on $mux $procmux$807.
+    dead port 1/2 on $mux $procmux$804.
+    dead port 2/2 on $mux $procmux$804.
+    dead port 1/2 on $mux $procmux$801.
+    dead port 2/2 on $mux $procmux$801.
+    dead port 2/2 on $mux $procmux$788.
+    dead port 1/2 on $mux $procmux$786.
+    dead port 1/2 on $mux $procmux$783.
+    dead port 2/2 on $mux $procmux$780.
+    dead port 1/2 on $mux $procmux$778.
+    dead port 2/2 on $mux $procmux$761.
+    dead port 1/2 on $mux $procmux$759.
+    dead port 1/2 on $mux $procmux$756.
+    dead port 2/2 on $mux $procmux$740.
+    dead port 1/2 on $mux $procmux$738.
+    dead port 1/2 on $mux $procmux$735.
+    dead port 2/2 on $mux $procmux$732.
+    dead port 2/2 on $mux $procmux$716.
+    dead port 1/2 on $mux $procmux$714.
+    dead port 1/2 on $mux $procmux$711.
+    dead port 2/2 on $mux $procmux$695.
+    dead port 1/2 on $mux $procmux$693.
+    dead port 1/2 on $mux $procmux$690.
+    dead port 1/2 on $mux $procmux$674.
+    dead port 2/2 on $mux $procmux$674.
+    dead port 1/2 on $mux $procmux$672.
+    dead port 2/2 on $mux $procmux$672.
+    dead port 1/2 on $mux $procmux$669.
+    dead port 2/2 on $mux $procmux$669.
+    dead port 1/2 on $mux $procmux$666.
+    dead port 2/2 on $mux $procmux$666.
+    dead port 1/2 on $mux $procmux$663.
+    dead port 2/2 on $mux $procmux$663.
+    dead port 2/2 on $mux $procmux$650.
+    dead port 1/2 on $mux $procmux$648.
+    dead port 1/2 on $mux $procmux$645.
+    dead port 1/2 on $mux $procmux$642.
+    dead port 1/2 on $mux $procmux$626.
+    dead port 2/2 on $mux $procmux$626.
+    dead port 1/2 on $mux $procmux$624.
+    dead port 2/2 on $mux $procmux$624.
+    dead port 1/2 on $mux $procmux$621.
+    dead port 2/2 on $mux $procmux$621.
+    dead port 1/2 on $mux $procmux$618.
+    dead port 2/2 on $mux $procmux$618.
+    dead port 1/2 on $mux $procmux$615.
+    dead port 2/2 on $mux $procmux$615.
+    dead port 1/2 on $mux $procmux$613.
+    dead port 2/2 on $mux $procmux$613.
+    dead port 2/2 on $mux $procmux$599.
+    dead port 1/2 on $mux $procmux$597.
+    dead port 1/2 on $mux $procmux$594.
+    dead port 1/2 on $mux $procmux$591.
+    dead port 1/2 on $mux $procmux$588.
+    dead port 2/2 on $mux $procmux$572.
+    dead port 2/2 on $mux $procmux$558.
+    dead port 1/2 on $mux $procmux$556.
+    dead port 1/2 on $mux $procmux$513.
+    dead port 1/2 on $mux $procmux$507.
+    dead port 1/2 on $mux $procmux$504.
+    dead port 1/2 on $mux $procmux$495.
+    dead port 1/2 on $mux $procmux$489.
+    dead port 1/2 on $mux $procmux$486.
+    dead port 1/2 on $mux $procmux$477.
+    dead port 1/2 on $mux $procmux$468.
+    dead port 1/2 on $mux $procmux$462.
+    dead port 1/2 on $mux $procmux$459.
+    dead port 1/2 on $mux $procmux$450.
+Removed 101 multiplexer ports.
+<suppressed ~520 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bci_ternary_core.
+    New ctrl vector for $pmux cell $procmux$1253: $auto$opt_reduce.cc:135:opt_pmux$2451
+    New ctrl vector for $pmux cell $procmux$1246: $auto$opt_reduce.cc:135:opt_pmux$2453
+    New ctrl vector for $pmux cell $procmux$1819: $auto$opt_reduce.cc:135:opt_pmux$2455
+    New ctrl vector for $pmux cell $procmux$1215: $auto$opt_reduce.cc:135:opt_pmux$2457
+    New ctrl vector for $pmux cell $procmux$1205: $auto$opt_reduce.cc:135:opt_pmux$2459
+    New ctrl vector for $pmux cell $procmux$1809: $auto$opt_reduce.cc:135:opt_pmux$2461
+    New ctrl vector for $pmux cell $procmux$1182: $auto$opt_reduce.cc:135:opt_pmux$2463
+    New ctrl vector for $pmux cell $procmux$1161: { $procmux$1907_CMP $auto$opt_reduce.cc:135:opt_pmux$2465 }
+    New ctrl vector for $pmux cell $procmux$1122: $auto$opt_reduce.cc:135:opt_pmux$2467
+    New ctrl vector for $pmux cell $procmux$1035: $auto$opt_reduce.cc:135:opt_pmux$2469
+    New ctrl vector for $pmux cell $procmux$1025: $auto$opt_reduce.cc:135:opt_pmux$2471
+    New ctrl vector for $pmux cell $procmux$2090: { $auto$opt_reduce.cc:135:opt_pmux$2473 $procmux$2124_CMP $procmux$2125_CMP }
+    New ctrl vector for $pmux cell $procmux$1385: $auto$opt_reduce.cc:135:opt_pmux$2475
+    New ctrl vector for $pmux cell $procmux$1904: { $procmux$1905_CMP $auto$opt_reduce.cc:135:opt_pmux$2481 $auto$opt_reduce.cc:135:opt_pmux$2479 $auto$opt_reduce.cc:135:opt_pmux$2477 }
+    New ctrl vector for $pmux cell $procmux$1898: $auto$opt_reduce.cc:135:opt_pmux$2483
+    New ctrl vector for $pmux cell $procmux$1345: $auto$opt_reduce.cc:135:opt_pmux$2485
+    New ctrl vector for $pmux cell $procmux$1319: $auto$opt_reduce.cc:135:opt_pmux$2487
+    New ctrl vector for $pmux cell $procmux$1312: $auto$opt_reduce.cc:135:opt_pmux$2489
+    New ctrl vector for $pmux cell $procmux$1279: $auto$opt_reduce.cc:135:opt_pmux$2491
+    New ctrl vector for $pmux cell $procmux$1674: $auto$opt_reduce.cc:135:opt_pmux$2493
+    New ctrl vector for $pmux cell $procmux$1664: $auto$opt_reduce.cc:135:opt_pmux$2495
+    New ctrl vector for $pmux cell $procmux$1428: $auto$opt_reduce.cc:135:opt_pmux$2497
+    New ctrl vector for $pmux cell $procmux$1435: $auto$opt_reduce.cc:135:opt_pmux$2499
+  Optimizing cells in module \bci_ternary_core.
+Performed a total of 23 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 576 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 549 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 540 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 536 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 535 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 534 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 533 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 532 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 531 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+<suppressed ~135 debug messages>
+Removed a total of 45 cells.
+
+4.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$2424 ($adff) from module bci_ternary_core (D = \tanh_q15$func$bci_ternary_core.v:316$10.$result, Q = \n_reg).
+Adding EN signal on $procdff$2219 ($adff) from module bci_ternary_core (D = $ternary$bci_ternary_core.v:284$55_Y, Q = \ch_zero_run_wr).
+Adding EN signal on $procdff$2184 ($adff) from module bci_ternary_core (D = $procmux$2107_Y, Q = \rom_addr).
+Adding EN signal on $procdff$2339 ($adff) from module bci_ternary_core (D = $procmux$1550_Y, Q = \div_rem).
+Adding EN signal on $procdff$2409 ($adff) from module bci_ternary_core (D = $procmux$1161_Y, Q = \ph_reg).
+Adding EN signal on $procdff$2239 ($adff) from module bci_ternary_core (D = $not$bci_ternary_core.v:678$247_Y, Q = \h_bank_sel).
+Adding EN signal on $procdff$2324 ($adff) from module bci_ternary_core (D = $sshr$bci_ternary_core.v:306$83_Y [31], Q = \div_sign).
+Adding EN signal on $procdff$2374 ($adff) from module bci_ternary_core (D = $procmux$1382_Y, Q = \mul_job).
+Adding EN signal on $procdff$2319 ($adff) from module bci_ternary_core (D = $procmux$1606_Y, Q = \div_cnt).
+Adding EN signal on $procdff$2314 ($adff) from module bci_ternary_core (D = $procmux$1618_Y, Q = \h_swap_pend).
+Adding EN signal on $procdff$2404 ($adff) from module bci_ternary_core (D = $add$bci_ternary_core.v:277$50_Y [41:10], Q = \px_reg).
+Adding EN signal on $procdff$2309 ($adff) from module bci_ternary_core (D = $procmux$1636_Y, Q = \rom_buf).
+Adding EN signal on $procdff$2304 ($adff) from module bci_ternary_core (D = $procmux$1649_Y, Q = \rom_wait).
+Adding EN signal on $procdff$2189 ($adff) from module bci_ternary_core (D = $procmux$2086_Y, Q = \bias_addr).
+Adding EN signal on $procdff$2299 ($adff) from module bci_ternary_core (D = $procmux$1705_Y, Q = \byte_ptr).
+Adding EN signal on $procdff$2399 ($adff) from module bci_ternary_core (D = $procmux$1195_Y, Q = \mv_acc).
+Adding EN signal on $procdff$2294 ($adff) from module bci_ternary_core (D = $procmux$1761_Y, Q = \gru_ph).
+Adding EN signal on $procdff$2289 ($adff) from module bci_ternary_core (D = $procmux$1796_Y, Q = \blk_cnt).
+Adding EN signal on $procdff$2284 ($adff) from module bci_ternary_core (D = $procmux$1845_Y, Q = \row_cnt).
+Adding EN signal on $procdff$2394 ($adff) from module bci_ternary_core (D = $procmux$1236_Y, Q = \mul_acc).
+Adding EN signal on $procdff$2364 ($adff) from module bci_ternary_core (D = \ch_init_mad_rd, Q = \norm_imad_r).
+Adding EN signal on $procdff$2279 ($adff) from module bci_ternary_core (D = $procmux$1870_Y, Q = \ch_cnt).
+Adding EN signal on $procdff$2274 ($adff) from module bci_ternary_core (D = $procmux$1880_Y, Q = \state).
+Adding EN signal on $procdff$2194 ($adff) from module bci_ternary_core (D = $procmux$2068_Y, Q = \ch_addr).
+Adding EN signal on $procdff$2269 ($adff) from module bci_ternary_core (D = $add$bci_ternary_core.v:718$261_Y, Q = \out_data).
+Adding EN signal on $procdff$2389 ($adff) from module bci_ternary_core (D = $procmux$1276_Y, Q = \mul_s).
+Adding EN signal on $procdff$2354 ($adff) from module bci_ternary_core (D = $logic_and$bci_ternary_core.v:287$57_Y, Q = \norm_drop_r).
+Adding EN signal on $procdff$2349 ($adff) from module bci_ternary_core (D = \ch_alive0_rd, Q = \norm_alive_r).
+Adding EN signal on $procdff$2249 ($adff) from module bci_ternary_core (D = \row_cnt, Q = \h_waddr).
+Adding EN signal on $procdff$2344 ($adff) from module bci_ternary_core (D = $ternary$bci_ternary_core.v:309$88_Y, Q = \div_den).
+Adding EN signal on $procdff$2414 ($adff) from module bci_ternary_core (D = \sigmoid_q15$func$bci_ternary_core.v:314$8.$result, Q = \z_reg).
+Adding EN signal on $procdff$2264 ($adff) from module bci_ternary_core (D = \row_cnt [2:0], Q = \out_idx).
+Adding EN signal on $procdff$2429 ($adff) from module bci_ternary_core (D = $add$bci_ternary_core.v:277$50_Y [31:0], Q = \term1_reg).
+Adding EN signal on $procdff$2254 ($adff) from module bci_ternary_core (D = $sshr$bci_ternary_core.v:651$225_Y [15:0], Q = \h_wdata).
+Adding EN signal on $procdff$2329 ($adff) from module bci_ternary_core (D = $procmux$1568_Y, Q = \div_sat).
+Adding EN signal on $procdff$2334 ($adff) from module bci_ternary_core (D = $procmux$968_Y [13], Q = \div_q [13]).
+Adding EN signal on $procdff$2334 ($adff) from module bci_ternary_core (D = $procmux$968_Y [12], Q = \div_q [12]).
+Adding EN signal on $procdff$2334 ($adff) from module bci_ternary_core (D = { $procmux$968_Y [14] $procmux$968_Y [11:0] }, Q = { \div_q [14] \div_q [11:0] }).
+Adding EN signal on $procdff$2209 ($adff) from module bci_ternary_core (D = $ternary$bci_ternary_core.v:303$82_Y, Q = \ch_mad_wr).
+Adding EN signal on $procdff$2234 ($adff) from module bci_ternary_core (D = $3\clamp_q12$func$bci_ternary_core.v:481$14.$result[15:0]$157, Q = \x_wdata).
+Adding EN signal on $procdff$2229 ($adff) from module bci_ternary_core (D = \ch_cnt, Q = \x_waddr).
+Adding EN signal on $procdff$2169 ($adff) from module bci_ternary_core (D = $procmux$2160_Y, Q = \busy).
+Adding EN signal on $procdff$2214 ($adff) from module bci_ternary_core (D = $add$bci_ternary_core.v:290$61_Y, Q = \ch_mad_fast_wr).
+Adding EN signal on $procdff$2419 ($adff) from module bci_ternary_core (D = \sigmoid_q15$func$bci_ternary_core.v:315$9.$result, Q = \r_reg).
+Adding EN signal on $procdff$2379 ($adff) from module bci_ternary_core (D = $procmux$1342_Y, Q = \mul_u).
+Adding EN signal on $procdff$2359 ($adff) from module bci_ternary_core (D = $add$bci_ternary_core.v:290$61_Y, Q = \norm_mf_r).
+Adding EN signal on $procdff$2204 ($adff) from module bci_ternary_core (D = $ternary$bci_ternary_core.v:296$72_Y, Q = \ch_mu_wr).
+Adding EN signal on $procdff$2384 ($adff) from module bci_ternary_core (D = $procmux$1309_Y, Q = \mul_u_top).
+Adding EN signal on $procdff$2369 ($adff) from module bci_ternary_core (D = $procmux$1418_Y, Q = \mul_cnt).
+Setting constant 1-bit at position 0 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 1 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 2 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 3 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 4 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 5 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 6 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 7 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 8 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 9 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 10 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 11 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 12 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 13 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 14 on $procdff$2449 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 0 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 1 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 2 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 3 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 4 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 5 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 6 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 7 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 8 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 9 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 10 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 11 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 12 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 13 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 14 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 15 on $procdff$2439 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 0 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 1 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 2 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 3 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 4 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 5 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 6 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 7 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 8 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 9 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 10 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 11 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 12 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 13 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 14 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 15 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 16 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 17 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 18 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 19 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 20 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 21 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 22 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 23 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 24 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 25 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 26 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 27 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 28 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 29 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 30 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 31 on $procdff$2444 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 0 on $procdff$2434 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 1 on $procdff$2434 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 2 on $procdff$2434 ($adff) from module bci_ternary_core.
+Setting constant 1-bit at position 3 on $procdff$2434 ($adff) from module bci_ternary_core.
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+Removed 54 unused cells and 1097 unused wires.
+<suppressed ~57 debug messages>
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+<suppressed ~26 debug messages>
+
+4.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bci_ternary_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~352 debug messages>
+
+4.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bci_ternary_core.
+    New ctrl vector for $pmux cell $procmux$1195: { $procmux$1011_CMP $auto$opt_reduce.cc:135:opt_pmux$2956 $procmux$1023_CMP $procmux$1028_CMP $procmux$1041_CMP $procmux$1054_CMP $procmux$1060_CMP }
+    New ctrl vector for $pmux cell $procmux$1636: $auto$opt_reduce.cc:135:opt_pmux$2958
+  Optimizing cells in module \bci_ternary_core.
+Performed a total of 2 changes.
+
+4.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 678 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 568 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 565 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+<suppressed ~339 debug messages>
+Removed a total of 113 cells.
+
+4.13. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:337:slice$2595 ($adffe) from module bci_ternary_core (D = $0\rom_buf[31:0], Q = \rom_buf).
+Adding EN signal on $auto$ff.cc:337:slice$2659 ($adffe) from module bci_ternary_core (D = $0\mv_acc[31:0], Q = \mv_acc).
+
+4.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+Removed 0 unused cells and 113 unused wires.
+<suppressed ~1 debug messages>
+
+4.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+
+4.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bci_ternary_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~351 debug messages>
+
+4.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bci_ternary_core.
+    New input vector for $reduce_and cell $auto$opt_dff.cc:252:make_patterns_logic$2968: { $auto$opt_dff.cc:234:make_patterns_logic$2507 $auto$opt_dff.cc:234:make_patterns_logic$2515 $auto$opt_dff.cc:234:make_patterns_logic$2521 $auto$opt_dff.cc:234:make_patterns_logic$2523 $auto$opt_dff.cc:234:make_patterns_logic$2525 $auto$opt_dff.cc:234:make_patterns_logic$2599 $auto$opt_dff.cc:234:make_patterns_logic$2601 $auto$opt_dff.cc:234:make_patterns_logic$2965 }
+  Optimizing cells in module \bci_ternary_core.
+Performed a total of 1 changes.
+
+4.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 569 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Computing hashes of 568 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+4.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+Removed 1 unused cells and 2 unused wires.
+<suppressed ~2 debug messages>
+
+4.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+
+4.23. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bci_ternary_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~351 debug messages>
+
+4.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bci_ternary_core.
+Performed a total of 0 changes.
+
+4.26. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 567 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Removed a total of 0 cells.
+
+4.27. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+
+4.29. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+
+4.30. Finished fast OPT passes. (There is nothing left to do.)
+
+5. Executing FSM pass (extract and optimize FSM).
+
+5.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+5.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+5.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+
+5.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+5.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+5.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 567 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bci_ternary_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~351 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bci_ternary_core.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 567 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+
+6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+7. Executing MEMORY pass.
+
+7.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+7.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+7.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+7.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+7.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+
+7.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+7.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+7.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+
+7.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+7.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 567 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Removed a total of 0 cells.
+
+8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bci_ternary_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~351 debug messages>
+
+8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bci_ternary_core.
+Performed a total of 0 changes.
+
+8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bci_ternary_core'.
+Computing hashes of 567 cells of `\bci_ternary_core'.
+Finding duplicate cells in `\bci_ternary_core'.
+Removed a total of 0 cells.
+
+8.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bci_ternary_core..
+
+8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bci_ternary_core.
+
+8.9. Finished fast OPT passes. (There is nothing left to do.)
+
+9. Printing statistics.
+
+=== bci_ternary_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      634 wires
+     8130 wire bits
+      159 public wires
+     3383 public wire bits
+       43 ports
+      640 port bits
+      567 cells
+       43   $add
+        6   $adff
+       47   $adffe
+        1   $and
+       45   $eq
+        4   $ge
+        7   $gt
+        3   $logic_and
+        8   $logic_not
+        4   $logic_or
+       13   $lt
+      208   $mux
+       45   $ne
+       21   $neg
+        3   $not
+        1   $or
+       41   $pmux
+       29   $reduce_and
+       11   $reduce_bool
+        7   $reduce_or
+        1   $shift
+        1   $shiftx
+        1   $sshl
+       17   $sub
+
+End of script. Logfile hash: c9cc18fd04, time: 0.53s, user: 0.52s, system: 0.02s, MEM: 38.82 MB peak
+Yosys 0.66 (git sha1 86f2ddebc-dirty, g++ 16.1.1 -march=x86-64 -mtune=generic -O2 -fno-plt -fexceptions -fstack-clash-protection -fcf-protection -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -ffile-prefix-map=/build/yosys/src=/usr/src/debug/yosys -fPIC -O3) [startdir/yosys at makepkg]
+Time spent: 24% 9x opt_clean (0 sec), 19% 6x opt_dff (0 sec), ...
