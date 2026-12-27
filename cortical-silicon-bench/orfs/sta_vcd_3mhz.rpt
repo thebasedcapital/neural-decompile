@@ -1,0 +1,39 @@
+OPENROAD: /OpenROAD-flow-scripts/tools/OpenROAD
+OpenROAD 26Q4-4490-g51b519df38 
+Features included (+) or not (-): -GPU +GUI
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+=== POST-ROUTE TIMING @ 3.0 MHz (TT 25C 1.80V) ===
+wns max 0.00
+tns max 0.00
+worst slack max 293.87
+worst slack min 0.35
+core_clock period_min = 12.67 fmax = 78.92
+=== POST-ROUTE POWER @ 3.0 MHz (DEFAULT ACTIVITY) ===
+[WARNING STA-2402] power activity propagation through registers did not converge after 50 passes.
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             8.63e-05   1.65e-06   8.43e-09   8.79e-05  29.3%
+Combinational          4.97e-05   6.14e-05   3.40e-08   1.11e-04  37.0%
+Clock                  5.80e-05   4.33e-05   1.48e-09   1.01e-04  33.7%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.94e-04   1.06e-04   4.39e-08   3.00e-04 100.0%
+                          64.6%      35.4%       0.0%
+=== POST-ROUTE POWER @ 3.0 MHz (VERILATOR VCD 58,993-CYCLE EVAL BIN) ===
+Annotated 3800 pin activities.
+vcd          3800
+unannotated 35990
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             8.66e-05   1.58e-06   8.04e-09   8.82e-05  38.8%
+Combinational          1.45e-05   2.35e-05   3.32e-08   3.80e-05  16.7%
+Clock                  5.80e-05   4.33e-05   1.48e-09   1.01e-04  44.5%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  1.59e-04   6.84e-05   4.27e-08   2.28e-04 100.0%
+                          69.9%      30.1%       0.0%
