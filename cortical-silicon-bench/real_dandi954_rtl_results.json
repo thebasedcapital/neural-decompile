@@ -1,0 +1,141 @@
+{
+  "dataset": "DANDI:000954 (FALCON H1 / sub-HumanPitt real human intracortical M1)",
+  "weight_provenance": "Freshly trained 1.58-bit Ternary QAT GRU (176->128->7) on held-in-calib (135,991 bins) using the exact fixed Q15 scales hardcoded in bci_ternary_core.v / 6_final.gds",
+  "eval_split": "held-in-minival (13 sessions across 6 clinical days)",
+  "y_scale": 0.00414,
+  "weight_distribution": {
+    "total": 117632,
+    "neg1": 38707,
+    "zero": 38265,
+    "pos1": 40660
+  },
+  "rtl_verification": {
+    "sessions": 13,
+    "cal_warmup_bins": 1300,
+    "eval_bins": 20920,
+    "masked_eval_bins": 20325,
+    "total_q12_outputs": 146440,
+    "simulated_clock_cycles": 1306706060,
+    "eval_cycles_min": 58993,
+    "eval_cycles_max": 58993,
+    "cal_cycles_min": 55825,
+    "cal_cycles_max": 55825,
+    "max_int_diff": 0,
+    "mismatch_count": 0,
+    "verilator_wall_sec": 84.66
+  },
+  "accuracy": {
+    "float_qat_r2": 0.7993,
+    "rtl_hardware_r2": 0.794,
+    "rtl_per_dof_r2": [
+      0.002,
+      -0.0297,
+      -0.1205,
+      0.6044,
+      0.8638,
+      0.8521,
+      0.8171
+    ],
+    "rtl_by_day_r2": {
+      "19250101": 0.836,
+      "19250108": 0.7781,
+      "19250113": 0.8037,
+      "19250115": 0.7919,
+      "19250119": 0.7848,
+      "19250120": 0.7762
+    },
+    "per_session": [
+      {
+        "session": "19250101T111740",
+        "day": "19250101",
+        "eval_bins": 1503,
+        "masked_bins": 1466,
+        "rtl_r2": 0.8332
+      },
+      {
+        "session": "19250101T112404",
+        "day": "19250101",
+        "eval_bins": 1714,
+        "masked_bins": 1658,
+        "rtl_r2": 0.8401
+      },
+      {
+        "session": "19250108T110520",
+        "day": "19250108",
+        "eval_bins": 1691,
+        "masked_bins": 1629,
+        "rtl_r2": 0.7038
+      },
+      {
+        "session": "19250108T111022",
+        "day": "19250108",
+        "eval_bins": 1831,
+        "masked_bins": 1811,
+        "rtl_r2": 0.813
+      },
+      {
+        "session": "19250108T111455",
+        "day": "19250108",
+        "eval_bins": 1761,
+        "masked_bins": 1736,
+        "rtl_r2": 0.8068
+      },
+      {
+        "session": "19250113T120811",
+        "day": "19250113",
+        "eval_bins": 1530,
+        "masked_bins": 1437,
+        "rtl_r2": 0.8262
+      },
+      {
+        "session": "19250113T121303",
+        "day": "19250113",
+        "eval_bins": 1536,
+        "masked_bins": 1517,
+        "rtl_r2": 0.7817
+      },
+      {
+        "session": "19250115T110633",
+        "day": "19250115",
+        "eval_bins": 1547,
+        "masked_bins": 1489,
+        "rtl_r2": 0.7971
+      },
+      {
+        "session": "19250115T111328",
+        "day": "19250115",
+        "eval_bins": 1530,
+        "masked_bins": 1498,
+        "rtl_r2": 0.7879
+      },
+      {
+        "session": "19250119T113543",
+        "day": "19250119",
+        "eval_bins": 1583,
+        "masked_bins": 1526,
+        "rtl_r2": 0.7081
+      },
+      {
+        "session": "19250119T114045",
+        "day": "19250119",
+        "eval_bins": 1657,
+        "masked_bins": 1606,
+        "rtl_r2": 0.8429
+      },
+      {
+        "session": "19250120T115044",
+        "day": "19250120",
+        "eval_bins": 1517,
+        "masked_bins": 1453,
+        "rtl_r2": 0.7307
+      },
+      {
+        "session": "19250120T115537",
+        "day": "19250120",
+        "eval_bins": 1520,
+        "masked_bins": 1499,
+        "rtl_r2": 0.8168
+      }
+    ]
+  }
+}

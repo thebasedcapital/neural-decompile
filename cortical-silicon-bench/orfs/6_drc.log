@@ -1,0 +1,7 @@
+Reading results/sky130hd/bci_ternary_core/base/6_final.gds ..
+    0.8s DRC section
+    0.8s BEOL section
+  115.9s OFFGRID-ANGLES section
+  119.5s Writing report database: /OpenROAD-flow-scripts/flow/reports/sky130hd/bci_ternary_core/base/6_drc.lyrdb ..
+  119.5s Total violations: 0
+Elapsed time: 1:59.79[h:]min:sec. CPU time: user 182.19 sys 0.79 (152%). Peak memory: 1309500KB.
