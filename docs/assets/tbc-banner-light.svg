@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 192" width="920" height="192" role="img" aria-label="neural-decompile — Self-stabilizing human BCI decoders compiled to streaming Rust, plus">
+  <defs><clipPath id="card-clip"><rect x="0.5" y="0.5" width="919" height="191" rx="6"/></clipPath></defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="920" height="192" fill="#f6f1e4"/>
+    <rect x="0" y="0" width="5" height="192" fill="#b83e2d"/>
+  </g>
+  <rect x="0.5" y="0.5" width="919" height="191" rx="6" fill="none" stroke="#dcd4c2" stroke-width="1"/>
+  
+    <g transform="translate(718, 22)">
+      <circle cx="0" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="0" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="18" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="36" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="54" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="72" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="90" r="1.15" fill="#cec4ae"/>
+    <circle cx="0" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="18" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="36" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="54" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="72" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="90" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="108" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="126" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="144" cy="108" r="1.15" fill="#cec4ae"/>
+    <circle cx="162" cy="108" r="1.15" fill="#cec4ae"/>
+      <line x1="46" y1="66" x2="128" y2="30" stroke="#2a2620" stroke-width="1.4"/>
+      <line x1="128" y1="30" x2="128" y2="102" stroke="#b83e2d" stroke-width="1.6"/>
+      <line x1="128" y1="102" x2="46" y2="66" stroke="#2a2620" stroke-width="1.4"/>
+      <circle cx="46" cy="66" r="13" fill="#f6f1e4" stroke="#b83e2d" stroke-width="1.8"/>
+      <circle cx="46" cy="66" r="9.5" fill="none" stroke="#b83e2d" stroke-width="1"/>
+      <circle cx="128" cy="30" r="12" fill="#f6f1e4" stroke="#2a2620" stroke-width="1.5"/>
+      <circle cx="128" cy="102" r="12" fill="#f6f1e4" stroke="#2a2620" stroke-width="1.5"/>
+      <text x="46" y="70" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#b83e2d">q0</text>
+      <text x="128" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#2a2620">q1</text>
+      <text x="128" y="106" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#2a2620">q2</text>
+    </g>
+  <text x="34" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.4" fill="#b83e2d">TBC RESEARCH  /  AUDITABLE DECODERS &amp; FSM COMPILER</text>
+  <text x="34" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#2a2620">neural-decompile</text>
+  <text x="34" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#6d665a">Self-stabilizing human BCI decoders compiled to streaming Rust, plus</text>
+  <text x="34" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#6d665a">certified RNN algorithm extraction and exact {-1, 0, +1} Moore-FSM splicing.</text>
+  <line x1="34" y1="138" x2="690" y2="138" stroke="#dcd4c2" stroke-width="1"/>
+  <text x="34" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#2a2620">1.04e-17 vs PyTorch</text><text x="34" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#6d665a">STREAMING PARITY</text><text x="200" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#2a2620">~11 µs/bin Rust</text><text x="200" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#6d665a">BCI LATENCY</text><text x="366" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#2a2620">254/254 exact int</text><text x="366" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#6d665a">FSM COMPILER</text><text x="532" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.2" font-weight="700" fill="#2a2620">18 Rust + 3 Py</text><text x="532" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" fill="#6d665a">VERIFIED TESTS</text>
+</svg>

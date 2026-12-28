@@ -1,13 +1,16 @@
-<h1 align="center">nd — Neural Decompiler</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/tbc-banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="docs/assets/tbc-banner-light.svg">
+  <img alt="nd — Neural Decompiler & Exact Moore-FSM Compiler" src="docs/assets/tbc-banner-light.svg" width="100%">
+</picture>
 
-<p align="center"><b>Self-stabilizing, auditable brain-computer-interface decoders — compiled to streaming Rust.</b></p>
+<br>
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/thebasedcapital/neural-decompile/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/thebasedcapital/neural-decompile/actions/workflows/ci.yml/badge.svg"></a>
   <a href="https://doi.org/10.5281/zenodo.19339860"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.19339860.svg"></a>
-  <img alt="Rust" src="https://img.shields.io/badge/runtime-Rust-orange">
-  <img alt="Data" src="https://img.shields.io/badge/data-FALCON%20H1%20human%20BCI-teal">
-  <a href="LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  · <b>Write-up:</b> <a href="https://tbcresearch.org/research/neural-decompile/">tbcresearch.org/research/neural-decompile</a>
+  · <b>Moore-FSM Compiler:</b> <a href="scripts/compile_fsm.py"><code>scripts/compile_fsm.py</code></a> (<code>nd patch --splice-into</code>)
 </p>
 
 **An intracortical decoder that is accurate yesterday drifts today.** `nd` treats decoders as programs: it diagnoses where they break, repairs them from seconds of data, compiles them to dependency-free streaming Rust, and—on small RNNs—certifies what algorithm they actually run.
