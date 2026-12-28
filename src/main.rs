@@ -227,7 +227,7 @@ enum Commands {
         eps: f64,
     },
 
-    /// Compile a decompiled Python program back into weight JSON
+    /// Compile a decompiled Python program back into weight JSON (or splice into an existing model)
     Patch {
         /// Path to decompiled .py file
         #[arg()]
@@ -236,6 +236,22 @@ enum Commands {
         /// Output JSON file (stdout if omitted)
         #[arg(short, long)]
         output: Option<PathBuf>,
+
+        /// Optional base RNN weight JSON to splice into (zero extra parameters)
+        #[arg(long)]
+        splice_into: Option<PathBuf>,
+
+        /// Comma-separated destination hidden neuron slots for --splice-into (e.g. 0,1,2,3)
+        #[arg(long, value_delimiter = ',')]
+        slots: Option<Vec<usize>>,
+
+        /// Comma-separated hidden neuron slots to zero out during --splice-into
+        #[arg(long, value_delimiter = ',')]
+        zero: Option<Vec<usize>>,
+
+        /// Replace output weights W_y and b_y with the spliced program's readout
+        #[arg(long, default_value_t = false)]
+        replace_output: bool,
     },
 
     /// Create a synthetic test GGUF file
@@ -857,8 +873,15 @@ fn main() -> Result<()> {
             Ok(())
         }
 
-        Commands::Patch { input, output } => {
-            patch::patch_file(&input, output.as_deref())?;
+        Commands::Patch { input, output, splice_into, slots, zero, replace_output } => {
+            patch::patch_file_with_options(
+                &input,
+                output.as_deref(),
+                splice_into.as_deref(),
+                slots.as_deref(),
+                zero.as_deref(),
+                replace_output,
+            )?;
             Ok(())
         }
 
