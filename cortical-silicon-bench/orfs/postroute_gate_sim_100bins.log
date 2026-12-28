@@ -1,0 +1,8 @@
+# Post-Route Sky130HD Gate-Level Netlist Verification (6_final.v + sky130_fd_sc_hd__tt_025C_1v80.lib)
+# Real human DANDI:000954 (sub-HumanPitt) held-in-minival session 0 (10 cal warmup + 100 live eval bins)
+[Case 1/1] eval_bins=100 | cyc/bin=[58993..58993] | max_diff=0 | elapsed=21.69s
+VERILATOR_DONE cases=1 cal_bins=10 eval_bins=100 total_outputs=700
+CYCLES_EVAL min=58993 max=58993 avg=58993.00 | jitter=0 | CYCLES_CAL min=55825 max=55825
+REALTIME_FREQ f_min_mhz=2.9497 (f_min_khz=2949.65) for 20ms bin
+SPEED wall_sec=21.691 | sim_bins_per_sec=5.1 | eval_bins_per_sec=4.6
+PARITY max_int_diff=0 | mismatch_count=0

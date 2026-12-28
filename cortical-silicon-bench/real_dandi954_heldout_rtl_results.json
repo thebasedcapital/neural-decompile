@@ -1,0 +1,256 @@
+{
+  "dataset": "DANDI:000954 (FALCON H1 / sub-HumanPitt held-out-calib: 14 future sessions across 7 days, 19250126..19250209)",
+  "weight_provenance": "Frozen 1.58-bit ternary weights trained strictly on earlier held-in-calib days (19250101..19250120); ZERO retraining on future days",
+  "unsupervised_init_bins_per_session": 500,
+  "cal_warmup_bins_per_session": 100,
+  "clean_future_days": {
+    "sessions": 14,
+    "cal_warmup_bins": 1400,
+    "eval_bins": 27490,
+    "masked_eval_bins": 26913,
+    "total_q12_outputs": 192430,
+    "simulated_clock_cycles": 1699872570,
+    "eval_cycles_min": 58993,
+    "eval_cycles_max": 58993,
+    "cal_cycles_min": 55825,
+    "cal_cycles_max": 55825,
+    "max_int_diff": 0,
+    "mismatch_count": 0,
+    "verilator_wall_sec": 107.63,
+    "rtl_hardware_r2": 0.2972,
+    "rtl_by_day_r2": {
+      "19250126": 0.3649,
+      "19250127": 0.2616,
+      "19250129": 0.1777,
+      "19250202": 0.3004,
+      "19250203": 0.3142,
+      "19250206": 0.3981,
+      "19250209": 0.2685
+    },
+    "per_session": [
+      {
+        "session": "19250126T113454",
+        "day": "19250126",
+        "eval_bins": 1876,
+        "masked_bins": 1836,
+        "rtl_r2": 0.3994
+      },
+      {
+        "session": "19250126T114029",
+        "day": "19250126",
+        "eval_bins": 1908,
+        "masked_bins": 1864,
+        "rtl_r2": 0.3299
+      },
+      {
+        "session": "19250127T120333",
+        "day": "19250127",
+        "eval_bins": 1954,
+        "masked_bins": 1901,
+        "rtl_r2": 0.3085
+      },
+      {
+        "session": "19250127T120826",
+        "day": "19250127",
+        "eval_bins": 2147,
+        "masked_bins": 2090,
+        "rtl_r2": 0.2217
+      },
+      {
+        "session": "19250129T112555",
+        "day": "19250129",
+        "eval_bins": 1969,
+        "masked_bins": 1932,
+        "rtl_r2": 0.2188
+      },
+      {
+        "session": "19250129T113059",
+        "day": "19250129",
+        "eval_bins": 1847,
+        "masked_bins": 1804,
+        "rtl_r2": 0.1282
+      },
+      {
+        "session": "19250202T113958",
+        "day": "19250202",
+        "eval_bins": 1906,
+        "masked_bins": 1861,
+        "rtl_r2": 0.4235
+      },
+      {
+        "session": "19250202T114452",
+        "day": "19250202",
+        "eval_bins": 1996,
+        "masked_bins": 1950,
+        "rtl_r2": 0.1705
+      },
+      {
+        "session": "19250203T113515",
+        "day": "19250203",
+        "eval_bins": 1869,
+        "masked_bins": 1821,
+        "rtl_r2": 0.3521
+      },
+      {
+        "session": "19250203T114018",
+        "day": "19250203",
+        "eval_bins": 1803,
+        "masked_bins": 1784,
+        "rtl_r2": 0.2755
+      },
+      {
+        "session": "19250206T112219",
+        "day": "19250206",
+        "eval_bins": 1970,
+        "masked_bins": 1930,
+        "rtl_r2": 0.2067
+      },
+      {
+        "session": "19250206T112712",
+        "day": "19250206",
+        "eval_bins": 1942,
+        "masked_bins": 1899,
+        "rtl_r2": 0.5757
+      },
+      {
+        "session": "19250209T111826",
+        "day": "19250209",
+        "eval_bins": 2213,
+        "masked_bins": 2169,
+        "rtl_r2": 0.2809
+      },
+      {
+        "session": "19250209T112327",
+        "day": "19250209",
+        "eval_bins": 2090,
+        "masked_bins": 2072,
+        "rtl_r2": 0.2543
+      }
+    ]
+  },
+  "sudden_20pct_electrode_dropout": {
+    "sessions": 14,
+    "cal_warmup_bins": 1400,
+    "eval_bins": 27490,
+    "masked_eval_bins": 26913,
+    "total_q12_outputs": 192430,
+    "simulated_clock_cycles": 1699872570,
+    "eval_cycles_min": 58993,
+    "eval_cycles_max": 58993,
+    "cal_cycles_min": 55825,
+    "cal_cycles_max": 55825,
+    "max_int_diff": 0,
+    "mismatch_count": 0,
+    "verilator_wall_sec": 119.04,
+    "rtl_hardware_r2": 0.1937,
+    "rtl_by_day_r2": {
+      "19250126": 0.305,
+      "19250127": 0.1469,
+      "19250129": 0.1459,
+      "19250202": 0.2319,
+      "19250203": 0.2075,
+      "19250206": 0.2558,
+      "19250209": 0.0739
+    },
+    "per_session": [
+      {
+        "session": "19250126T113454",
+        "day": "19250126",
+        "eval_bins": 1876,
+        "masked_bins": 1836,
+        "rtl_r2": 0.3226
+      },
+      {
+        "session": "19250126T114029",
+        "day": "19250126",
+        "eval_bins": 1908,
+        "masked_bins": 1864,
+        "rtl_r2": 0.2869
+      },
+      {
+        "session": "19250127T120333",
+        "day": "19250127",
+        "eval_bins": 1954,
+        "masked_bins": 1901,
+        "rtl_r2": 0.1212
+      },
+      {
+        "session": "19250127T120826",
+        "day": "19250127",
+        "eval_bins": 2147,
+        "masked_bins": 2090,
+        "rtl_r2": 0.1676
+      },
+      {
+        "session": "19250129T112555",
+        "day": "19250129",
+        "eval_bins": 1969,
+        "masked_bins": 1932,
+        "rtl_r2": 0.1757
+      },
+      {
+        "session": "19250129T113059",
+        "day": "19250129",
+        "eval_bins": 1847,
+        "masked_bins": 1804,
+        "rtl_r2": 0.1081
+      },
+      {
+        "session": "19250202T113958",
+        "day": "19250202",
+        "eval_bins": 1906,
+        "masked_bins": 1861,
+        "rtl_r2": 0.2674
+      },
+      {
+        "session": "19250202T114452",
+        "day": "19250202",
+        "eval_bins": 1996,
+        "masked_bins": 1950,
+        "rtl_r2": 0.1933
+      },
+      {
+        "session": "19250203T113515",
+        "day": "19250203",
+        "eval_bins": 1869,
+        "masked_bins": 1821,
+        "rtl_r2": 0.2298
+      },
+      {
+        "session": "19250203T114018",
+        "day": "19250203",
+        "eval_bins": 1803,
+        "masked_bins": 1784,
+        "rtl_r2": 0.1844
+      },
+      {
+        "session": "19250206T112219",
+        "day": "19250206",
+        "eval_bins": 1970,
+        "masked_bins": 1930,
+        "rtl_r2": 0.2531
+      },
+      {
+        "session": "19250206T112712",
+        "day": "19250206",
+        "eval_bins": 1942,
+        "masked_bins": 1899,
+        "rtl_r2": 0.2573
+      },
+      {
+        "session": "19250209T111826",
+        "day": "19250209",
+        "eval_bins": 2213,
+        "masked_bins": 2169,
+        "rtl_r2": 0.181
+      },
+      {
+        "session": "19250209T112327",
+        "day": "19250209",
+        "eval_bins": 2090,
+        "masked_bins": 2072,
+        "rtl_r2": -0.045
+      }
+    ]
+  }
+}
